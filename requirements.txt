@@ -1,0 +1,12 @@
+numpy
+scipy
+librosa
+soundfile
+tensorflow
+fastapi
+uvicorn
+python-multipart
+scikit-learn
+matplotlib
+pillow
+requests
